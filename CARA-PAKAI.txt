@@ -1,0 +1,9 @@
+ISI FOLDER
+- index.html, style.css, script.js : undangan asli
+- bunga.css, bunga.js              : hiasan bunga
+- musik.mp3                        : musik (ganti dengan lagu lain, namanya harus tetap musik.mp3)
+- foto/                            : foto sampul, hero, dan foto pengantin (4 foto)
+- SEMUA-KODE.txt                   : seluruh kode dalam satu file (hanya untuk dibaca, boleh dihapus)
+
+CARA PASANG DI GITHUB
+Upload isi folder ini (bukan zip-nya) ke halaman utama repo, lalu aktifkan Settings > Pages > main / (root).
